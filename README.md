@@ -1,4 +1,5 @@
 # Stock Price Time Series Analysis 📈
+video link - https://drive.google.com/file/d/1kddoS-fFSXYPm3KvSC54NAhNnEPM0DxY/view?usp=drive_link
 
 ## 📌 Project Overview
 This project analyzes stock price data to identify trends, monthly average movement, and seasonal patterns using Python.
